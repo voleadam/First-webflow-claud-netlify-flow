@@ -6,13 +6,22 @@
   <meta content="Not Found" property="og:title">
   <meta content="Not Found" property="twitter:title">
   <meta content="width=device-width, initial-scale=1" name="viewport">
-  <link href="css/normalize.css" rel="stylesheet" type="text/css">
-  <link href="css/webflow.css" rel="stylesheet" type="text/css">
-  <link href="css/volenters-stupendous-site.webflow.css" rel="stylesheet" type="text/css">
+  <link rel="preload" href="css/normalize.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="css/webflow.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="css/volenters-stupendous-site.webflow.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link href="css/normalize.css" rel="stylesheet" type="text/css">
+    <link href="css/webflow.css" rel="stylesheet" type="text/css">
+    <link href="css/volenters-stupendous-site.webflow.css" rel="stylesheet" type="text/css">
+  </noscript>
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous">
-  <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js" type="text/javascript"></script>
-  <script type="text/javascript">WebFont.load({  google: {    families: ["Permanent Marker:300,400,500,600,700","Red Hat Display:300,400,500,600,700"]  }});</script>
+  <script>
+    WebFontConfig={google:{families:["Permanent Marker:300,400,500,600,700","Red Hat Display:300,400,500,600,700"]}};
+    (function(d){var wf=d.createElement("script"),s=d.scripts[0];
+    wf.src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js";
+    wf.async=true;s.parentNode.insertBefore(wf,s);})(document);
+  </script>
   <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon">
   <link href="images/webclip.png" rel="apple-touch-icon">
 </head>

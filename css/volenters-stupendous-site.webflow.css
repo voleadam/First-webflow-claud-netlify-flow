@@ -3,7 +3,7 @@
   src: url('../fonts/Sato-Medium.ttf') format("truetype");
   font-weight: 500;
   font-style: normal;
-  font-display: auto;
+  font-display: swap;
 }
 
 :root {
@@ -4062,7 +4062,7 @@ figcaption {
   src: url('../fonts/Sato-Medium.ttf') format('truetype');
   font-weight: 500;
   font-style: normal;
-  font-display: auto;
+  font-display: swap;
 }
 body {
   -webkit-font-smoothing: antialiased;

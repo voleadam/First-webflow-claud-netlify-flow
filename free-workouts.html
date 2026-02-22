@@ -13,13 +13,22 @@
   <meta property="og:type" content="website">
   <meta content="summary_large_image" name="twitter:card">
   <meta content="width=device-width, initial-scale=1" name="viewport">
-  <link href="css/normalize.css" rel="stylesheet" type="text/css">
-  <link href="css/webflow.css" rel="stylesheet" type="text/css">
-  <link href="css/volenters-stupendous-site.webflow.css" rel="stylesheet" type="text/css">
+  <link rel="preload" href="css/normalize.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="css/webflow.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="css/volenters-stupendous-site.webflow.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link href="css/normalize.css" rel="stylesheet" type="text/css">
+    <link href="css/webflow.css" rel="stylesheet" type="text/css">
+    <link href="css/volenters-stupendous-site.webflow.css" rel="stylesheet" type="text/css">
+  </noscript>
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous">
-  <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js" type="text/javascript"></script>
-  <script type="text/javascript">WebFont.load({  google: {    families: ["Permanent Marker:300,400,500,600,700","Red Hat Display:300,400,500,600,700"]  }});</script>
+  <script>
+    WebFontConfig={google:{families:["Permanent Marker:300,400,500,600,700","Red Hat Display:300,400,500,600,700"]}};
+    (function(d){var wf=d.createElement("script"),s=d.scripts[0];
+    wf.src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js";
+    wf.async=true;s.parentNode.insertBefore(wf,s);})(document);
+  </script>
   <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon">
   <link href="images/webclip.png" rel="apple-touch-icon">
 </head>
@@ -53,7 +62,7 @@
           <div role="list" class="product-list">
             <div role="listitem" class="product-item">
               <a href="detail_free-plans.html" class="product-card w-inline-block">
-                <div class="product-image-wrap"><img alt="30-Min Full Body HIIT" src="images/guillaume-bolduc-hdBaq9W0hRY-unsplash.webp" class="product-image" loading="lazy"></div>
+                <div class="product-image-wrap"><img alt="30-Min Full Body HIIT" src="images/guillaume-bolduc-hdBaq9W0hRY-unsplash-p-800.webp" class="product-image" srcset="images/guillaume-bolduc-hdBaq9W0hRY-unsplash-p-500.webp 500w, images/guillaume-bolduc-hdBaq9W0hRY-unsplash-p-800.webp 800w, images/guillaume-bolduc-hdBaq9W0hRY-unsplash-p-1080.webp 1080w, images/guillaume-bolduc-hdBaq9W0hRY-unsplash-p-1600.webp 1600w, images/guillaume-bolduc-hdBaq9W0hRY-unsplash.webp 2255w" sizes="(max-width: 479px) 100vw, (max-width: 991px) 45vw, 400px" loading="lazy"></div>
                 <div class="product-description">
                   <div>
                     <div class="label _15-margin">Beginner</div>
@@ -68,7 +77,7 @@
             </div>
             <div role="listitem" class="product-item">
               <a href="detail_free-plans.html" class="product-card w-inline-block">
-                <div class="product-image-wrap"><img alt="Core & Abs Blast" src="images/logan-weaver-24LpwagvuDY-unsplash.webp" class="product-image" loading="lazy"></div>
+                <div class="product-image-wrap"><img alt="Core & Abs Blast" src="images/logan-weaver-24LpwagvuDY-unsplash-p-800.webp" class="product-image" srcset="images/logan-weaver-24LpwagvuDY-unsplash-p-500.webp 500w, images/logan-weaver-24LpwagvuDY-unsplash-p-800.webp 800w, images/logan-weaver-24LpwagvuDY-unsplash-p-1080.webp 1080w, images/logan-weaver-24LpwagvuDY-unsplash.webp 1581w" sizes="(max-width: 479px) 100vw, (max-width: 991px) 45vw, 400px" loading="lazy"></div>
                 <div class="product-description">
                   <div>
                     <div class="label _15-margin">All Levels</div>
@@ -83,7 +92,7 @@
             </div>
             <div role="listitem" class="product-item">
               <a href="detail_free-plans.html" class="product-card w-inline-block">
-                <div class="product-image-wrap"><img alt="Lower Body Strength" src="images/logan-weaver-Oyw8t2UTUWQ-unsplash.webp" class="product-image" loading="lazy"></div>
+                <div class="product-image-wrap"><img alt="Lower Body Strength" src="images/logan-weaver-Oyw8t2UTUWQ-unsplash-p-800.webp" class="product-image" srcset="images/logan-weaver-Oyw8t2UTUWQ-unsplash-p-500.webp 500w, images/logan-weaver-Oyw8t2UTUWQ-unsplash-p-800.webp 800w, images/logan-weaver-Oyw8t2UTUWQ-unsplash-p-1080.webp 1080w, images/logan-weaver-Oyw8t2UTUWQ-unsplash-p-1600.webp 1600w, images/logan-weaver-Oyw8t2UTUWQ-unsplash.webp 1780w" sizes="(max-width: 479px) 100vw, (max-width: 991px) 45vw, 400px" loading="lazy"></div>
                 <div class="product-description">
                   <div>
                     <div class="label _15-margin">Intermediate</div>
@@ -98,7 +107,7 @@
             </div>
             <div role="listitem" class="product-item">
               <a href="detail_free-plans.html" class="product-card w-inline-block">
-                <div class="product-image-wrap"><img alt="Upper Body Tone" src="images/morgan-petroski-rx6wXNsXUOE-unsplash.webp" class="product-image" loading="lazy"></div>
+                <div class="product-image-wrap"><img alt="Upper Body Tone" src="images/morgan-petroski-rx6wXNsXUOE-unsplash-p-800.webp" class="product-image" srcset="images/morgan-petroski-rx6wXNsXUOE-unsplash-p-500.webp 500w, images/morgan-petroski-rx6wXNsXUOE-unsplash-p-800.webp 800w, images/morgan-petroski-rx6wXNsXUOE-unsplash-p-1080.webp 1080w, images/morgan-petroski-rx6wXNsXUOE-unsplash-p-1600.webp 1600w, images/morgan-petroski-rx6wXNsXUOE-unsplash.webp 3195w" sizes="(max-width: 479px) 100vw, (max-width: 991px) 45vw, 400px" loading="lazy"></div>
                 <div class="product-description">
                   <div>
                     <div class="label _15-margin">Beginner</div>
@@ -113,7 +122,7 @@
             </div>
             <div role="listitem" class="product-item">
               <a href="detail_free-plans.html" class="product-card w-inline-block">
-                <div class="product-image-wrap"><img alt="Yoga & Mobility Flow" src="images/angelos-michalopoulos-S3Rs0DcvvK0-unsplash.webp" class="product-image" loading="lazy"></div>
+                <div class="product-image-wrap"><img alt="Yoga & Mobility Flow" src="images/angelos-michalopoulos-S3Rs0DcvvK0-unsplash-p-800.webp" class="product-image" srcset="images/angelos-michalopoulos-S3Rs0DcvvK0-unsplash-p-500.webp 500w, images/angelos-michalopoulos-S3Rs0DcvvK0-unsplash-p-800.webp 800w, images/angelos-michalopoulos-S3Rs0DcvvK0-unsplash-p-1080.webp 1080w, images/angelos-michalopoulos-S3Rs0DcvvK0-unsplash-p-1600.webp 1600w, images/angelos-michalopoulos-S3Rs0DcvvK0-unsplash.webp 1759w" sizes="(max-width: 479px) 100vw, (max-width: 991px) 45vw, 400px" loading="lazy"></div>
                 <div class="product-description">
                   <div>
                     <div class="label _15-margin">All Levels</div>
@@ -128,7 +137,7 @@
             </div>
             <div role="listitem" class="product-item">
               <a href="detail_free-plans.html" class="product-card w-inline-block">
-                <div class="product-image-wrap"><img alt="High Intensity Cardio Burn" src="images/hipcravo-DC5akQJyH4I-unsplash.webp" class="product-image" loading="lazy"></div>
+                <div class="product-image-wrap"><img alt="High Intensity Cardio Burn" src="images/hipcravo-DC5akQJyH4I-unsplash-p-800.webp" class="product-image" srcset="images/hipcravo-DC5akQJyH4I-unsplash-p-500.webp 500w, images/hipcravo-DC5akQJyH4I-unsplash-p-800.webp 800w, images/hipcravo-DC5akQJyH4I-unsplash-p-1080.webp 1080w, images/hipcravo-DC5akQJyH4I-unsplash-p-1600.webp 1600w, images/hipcravo-DC5akQJyH4I-unsplash.webp 3018w" sizes="(max-width: 479px) 100vw, (max-width: 991px) 45vw, 400px" loading="lazy"></div>
                 <div class="product-description">
                   <div>
                     <div class="label _15-margin">Advanced</div>
